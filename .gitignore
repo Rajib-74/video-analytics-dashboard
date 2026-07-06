@@ -1,0 +1,22 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Uploads
+backend/uploads/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
